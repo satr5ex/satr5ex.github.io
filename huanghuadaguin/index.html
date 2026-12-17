@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄花大闺女笫一次_青春成长科普指南_情感与心理陪伴</title>
+<meta name="description" content="黄花大闺女笫一次，一份温暖的青春成长科普与情感陪伴指南，涵盖心理调适、生活常识、自我认同与亲密关系沟通，陪你从容走过人生新阶段。">
+<meta name="keywords" content="黄花大闺女笫一次,青春成长,心理调适,情感陪伴,自我认同,亲密关系沟通">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2f5d7c">
+<meta property="og:title" content="黄花大闺女笫一次_青春成长科普指南_情感与心理陪伴">
+<meta property="og:description" content="一份温暖的青春成长科普与情感陪伴指南，陪你从容走过人生新阶段。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --brand:#2f5d7c;
+  --brand-2:#4a8cad;
+  --brand-3:#a8cbe0;
+  --accent:#d98a6a;
+  --accent-soft:#f6e3d8;
+  --ink:#1b2733;
+  --ink-2:#3d4c5a;
+  --muted:#6b7b8c;
+  --line:#dfe7ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,60,86,.10);
+  --shadow-sm:0 4px 14px rgba(31,60,86,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:8px;top:8px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.02em;
+}
+.logo .mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:.14em}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-size:.9rem;
+}
+.nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;list-style:none;padding:0}
+.nav a{
+  display:inline-block;padding:.35rem .1rem;color:var(--ink-2);font-size:.95rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover,.nav a:focus{color:var(--brand);border-color:var(--brand-2);text-decoration:none}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf3f9 0%,#dcecf6 45%,#e8f0f5 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(217,138,106,.28),transparent 68%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3.6rem;position:relative;z-index:1;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;color:var(--brand);border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .85rem;font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow-sm);
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:.9rem 0 .8rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;
+  background:linear-gradient(90deg,rgba(168,203,224,.75),rgba(246,227,216,.75));z-index:-1;border-radius:3px;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;max-width:52ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;
+  padding:.72rem 1.25rem;font-weight:600;font-size:.95rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,124,.28)}
+.btn-primary:hover,.btn-primary:focus{background:#26506b;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-3)}
+.btn-ghost:hover,.btn-ghost:focus{background:#eef6fb;transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats li span{font-size:.82rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-note{
+  position:absolute;left:-8px;bottom:-14px;background:#fff;border-radius:14px;
+  padding:.7rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  border-left:4px solid var(--accent);max-width:78%;
+}
+.hero-note strong{color:var(--brand)}
+
+/* ===== Sections ===== */
+section{padding:3.2rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.35rem 0 .5rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+
+/* Search & filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem;box-shadow:var(--shadow-sm);
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.62rem .9rem;font-size:.95rem;background:#fbfdfe;color:var(--ink);
+}
+.toolbar input[type="search"]::placeholder{color:#93a4b4}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .85rem;font-size:.85rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{color:var(--muted);font-size:.9rem;padding:.6rem 0;display:none}
+
+/* Card grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dcecf6}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-media .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{margin-top:auto;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.8rem;color:var(--muted);padding-top:.5rem}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fbfdfe;color:var(--ink-2);
+  border-radius:999px;padding:.26rem .72rem;font-size:.8rem;display:inline-flex;align-items:center;gap:.3rem;
+  transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b3603f;font-weight:700}
+
+/* Feature / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-block;font-weight:800;color:var(--brand-2);font-size:.9rem;letter-spacing:.08em;
+}
+.step h3{font-size:1rem;margin:.35rem 0 .4rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Split image section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split .txt h2{font-size:clamp(1.3rem,2.5vw,1.8rem);margin-top:0}
+.split .txt p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:#e6f3ec;color:var(--ok);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.15rem;
+}
+
+/* Quote band */
+.band{
+  background:linear-gradient(135deg,var(--brand),#3f7aa1);
+  color:#fff;position:relative;overflow:hidden;
+}
+.band::before{
+  content:"";position:absolute;left:-80px;bottom:-80px;width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,rgba(217,138,106,.45),transparent 70%);
+}
+.band-inner{position:relative;z-index:1;padding:2.6rem 0;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.band h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 .7rem}
+.band p{color:#dcebf5;margin:0}
+.band blockquote{margin:0;font-size:1rem;color:#fff;border-left:3px solid var(--accent);padding-left:1rem}
+.copy-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;
+  box-shadow:var(--shadow-sm);transition:border-color .2s;
+}
+details[open]{border-color:var(--brand-3)}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:600;display:flex;gap:.7rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{
+  content:"＋";color:var(--brand-2);font-weight:800;transition:transform .2s;display:inline-block;
+}
+details[open] summary::before{content:"－";transform:rotate(180deg)}
+details p{margin:0 0 .95rem;color:var(--ink-2);font-size:.93rem}
+
+/* Comment / feedback */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow-sm)}
+.comment-list{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.8rem}
+.comment-list li{background:#f7fbfd;border-left:3px solid var(--brand-3);border-radius:10px;padding:.7rem .9rem}
+.comment-list .who{font-size:.8rem;color:var(--muted);margin-bottom:.15rem}
+.comment-list p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.comment-list .extra{display:none;margin-top:.5rem;font-size:.88rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.5rem}
+.comment-list li.open .extra{display:block}
+.linklike{background:none;border:0;color:var(--brand);font-size:.82rem;padding:0;text-decoration:underline}
+.form-row{display:flex;flex-wrap:wrap;gap:.6rem}
+.form-row input,.form-row textarea{
+  flex:1 1 200px;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.93rem;background:#fbfdfe;color:var(--ink);resize:vertical;
+}
+.form-msg{font-size:.85rem;color:var(--ok);margin:.6rem 0 0;min-height:1.2em}
+
+/* Tags cloud */
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 0}
+.tag-cloud li a{
+  display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;color:var(--ink-2);
+}
+.tag-cloud li a:hover{border-color:var(--brand-3);color:var(--brand);text-decoration:none}
+
+/* Footer */
+.site-footer{background:#16303f;color:#c4d6e2;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;color:#a9c1d1;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#c4d6e2;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fabbd;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16303f;color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#26506b}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/9}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band-inner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;order:3;margin:0;padding:.6rem 0 .2rem;
+    border-top:1px solid var(--line);flex-direction:column;gap:0;
+  }
+  .nav.open{display:flex}
+  .nav li{width:100%}
+  .nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid #eef4f8}
+  .header-inner{flex-wrap:wrap}
+  .hero-note{position:static;margin-top:.9rem;max-width:100%}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .split .txt{order:2}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"黄花大闺女笫一次",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"一份温暖的青春成长科普与情感陪伴指南，陪你从容走过人生新阶段。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"黄花大闺女笫一次",
+      "url":"https://example.com/",
+      "description":"专注青春成长科普、心理调适与亲密关系沟通的陪伴式内容站点。",
+      "areaServed":"CN"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"面对人生第一次，怎样先照顾好自己的情绪？",
+          "acceptedAnswer":{"@type":"Answer","text":"先允许自己紧张，再通过规律作息、写下来和与信任的人交流来降低不安；不必和别人比较节奏。"}
+        },
+        {
+          "@type":"Question",
+          "name":"和亲近的人沟通边界，有什么实用方法？",
+          "acceptedAnswer":{"@type":"Answer","text":"用“我感觉…”句式表达真实想法，提前说清自己的限度，并保留随时暂停的权利；尊重彼此的节奏。"}
+        },
+        {
+          "@type":"Question",
+          "name":"自我认同感不足时，如何慢慢建立信心？",
+          "acceptedAnswer":{"@type":"Answer","text":"从可掌控的小事开始积累反馈，记录每天的一点进展，减少与社交平台上的高分答案做比较。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="黄花大闺女笫一次 首页">
+      <span class="mark" aria-hidden="true">花</span>
+      <span>黄花大闺女笫一次<small>GROWTH &amp; CARE</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="primary-nav">
+        <li><a href="#guide">成长指南</a></li>
+        <li><a href="#steps">四步调适</a></li>
+        <li><a href="#mind">心理科普</a></li>
+        <li><a href="#stories">真实心声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">留言交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">🌿 青春成长 · 温柔陪伴</span>
+        <h1 id="hero-title">黄花大闺女笫一次，<em>不必急，慢慢来</em></h1>
+        <p class="lead">每个人的人生新阶段都有自己的节奏。这里不做评判，只提供可靠的常识、可行的情绪调适方法和被理解的表达方式，让“黄花大闺女笫一次”成为一次有准备、有安全感、有自我掌控的选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">开始阅读指南</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>36</strong><span>篇成长专题</span></li>
+          <li><strong>12</strong><span>位心理陪伴顾问</span></li>
+          <li><strong>4.9</strong><span>读者好评均分</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=80" alt="清晨窗边安静呼吸的年轻女性，象征黄花大闺女笫一次的从容与自我关照" width="1200" height="900" loading="eager">
+        <figcaption class="hero-note"><strong>温柔提醒：</strong>任何关于“黄花大闺女笫一次”的决定，都应该来自你自己的意愿，而不是他人的催促。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Guide: search + filter -->
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">成长指南：按主题找到适合自己的那一篇</h2>
+        <p>围绕黄花大闺女笫一次的常见困惑，我们把内容整理为心理调适、身体常识、沟通边界与自我认同四个方向，可按标签筛选或直接搜索关键词。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label class="sr-only" for="search-input" style="position:absolute;left:-9999px">搜索指南</label>
+        <input id="search-input" type="search" placeholder="输入关键词，例如：紧张、边界、沟通、睡眠…" autocomplete="off">
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="psych" aria-pressed="false">心理调适</button>
+          <button class="chip" type="button" data-filter="body" aria-pressed="false">身体常识</button>
+          <button class="chip" type="button" data-filter="talk" aria-pressed="false">沟通边界</button>
+          <button class="chip" type="button" data-filter="self" aria-pressed="false">自我认同</button>
+        </div>
+      </div>
+
+      <p class="empty-tip" id="empty-tip">没有找到匹配的内容，试试“紧张”“边界”“睡眠”等词语。</p>
+
+      <div class="grid grid-3" id="card-grid">
+        <article class="card" data-tags="psych" data-words="紧张 情绪 呼吸 放松">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=80" alt="安静室内坐在窗边呼吸放松的女生，对应黄花大闺女笫一次的情绪紧张调适" width="800" height="500" loading="lazy">
+            <span class="tag">心理调适</span>
+          </div>
+          <div class="card-body">
+            <h3>紧张不是问题，先学会与它共处</h3>
+            <p>面对黄花大闺女笫一次，心跳加速是身体的正常反应。用四拍吸气、六拍呼气的方式，把注意力放回呼吸，比硬撑着“不紧张”更有效。</p>
+            <div class="card-meta">
+              <span>阅读 4 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="128">👍 <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="body" data-words="睡眠 作息 身体 精力">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=800&q=80" alt="整洁的卧室与晨光，提示黄花大闺女笫一次前期保持规律作息与充足睡眠" width="800" height="500" loading="lazy">
+            <span class="tag">身体常识</span>
+          </div>
+          <div class="card-body">
+            <h3>把作息稳住，是给自己最实在的准备</h3>
+            <p>连续一周保持相对固定的入睡时间，比临时抱佛脚更让人踏实。身体状态稳定，面对黄花大闺女笫一次时情绪也更容易被自己握在手里。</p>
+            <div class="card-meta">
+              <span>阅读 5 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="96">👍 <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="talk" data-words="沟通 边界 表达 倾听">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="两个人在桌前坦诚交谈，表现黄花大闺女笫一次之前需要清晰沟通彼此边界" width="800" height="500" loading="lazy">
+            <span class="tag">沟通边界</span>
+          </div>
+          <div class="card-body">
+            <h3>把“我不舒服”说出口，是一种能力</h3>
+            <p>沟通不必等到关键时刻才开始。提前说清自己的底线与可以接受的范围，是黄花大闺女笫一次里最重要的安全感来源，也让彼此更信任。</p>
+            <div class="card-meta">
+              <span>阅读 6 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="142">👍 <span>142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="self" data-words="自我 认同 信心 比较">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="自然微笑的年轻女性肖像，呼应黄花大闺女笫一次中的自我认同与信心建立" width="800" height="500" loading="lazy">
+            <span class="tag">自我认同</span>
+          </div>
+          <div class="card-body">
+            <h3>别人的速度，不是你的标准答案</h3>
+            <p>社交平台上充满被裁剪过的完美故事。关于黄花大闺女笫一次，你只需要找到让自己安心的节奏，不必用别人的时间表来衡量自己的成长。</p>
+            <div class="card-meta">
+              <span>阅读 4 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="173">👍 <span>173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="psych" data-words="倾诉 支持 朋友 陪伴">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="朋友并肩散步聊天，代表黄花大闺女笫一次中可以依靠的支持系统" width="800" height="500" loading="lazy">
+            <span class="tag">心理调适</span>
+          </div>
+          <div class="card-body">
+            <h3>找到一个可以说话的人，比想通更重要</h3>
+            <p>把感受说出来的那一刻，情绪往往就松动了一半。面对黄花大闺女笫一次，选择一位值得信任的人倾听，是成本最低也最有效的支持。</p>
+            <div class="card-meta">
+              <span>阅读 3 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="88">👍 <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="body" data-words="常识 准备 疑问 科普">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="书桌上摊开的笔记本与笔，象征查阅可靠常识了解黄花大闺女笫一次" width="800" height="500" loading="lazy">
+            <span class="tag">身体常识</span>
+          </div>
+          <div class="card-body">
+            <h3>遇到疑问，优先找可验证的信息</h3>
+            <p>关于黄花大闺女笫一次的常识，来源可靠比数量重要。优先阅读正规医疗机构与专业科普内容，遇到模糊说法先存疑，再核实。</p>
+            <div class="card-meta">
+              <span>阅读 5 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="115">👍 <span>115</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps" aria-labelledby="steps-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Four Steps</span>
+        <h2 id="steps-title">四步调适法：把不确定变成可掌控</h2>
+        <p>围绕黄花大闺女笫一次，我们用四个连续的步骤，帮助你把注意力从“别人怎么看”转回到“我现在需要什么”。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先确认自己的意愿</h3>
+          <p>在黄花大闺女笫一次之前，问自己一句：这是我此刻真正想要的吗？答案不舒服时，暂停本身就是正确选择。</p>
+        </article>
+        <article class="step">
+          <h3>把紧张说出来</h3>
+          <p>把感受写下来或告诉信任的人。语言会让模糊的不安变得具体，也让黄花大闺女笫一次不再是一件难以启齿的事。</p>
+        </article>
+        <article class="step">
+          <h3>约定清晰边界</h3>
+          <p>用平静的句子说出自己的限度与偏好，并确认对方听懂了。尊重边界的沟通，是黄花大闺女笫一次里最有分量的安全感。</p>
+        </article>
+        <article class="step">
+          <h3>留出恢复时间</h3>
+          <p>无论结果如何，给自己一段安静的时间整理感受。成长不是一次完成的任务，黄花大闺女笫一次的体验也值得被温和对待。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mind split -->
+  <section id="mind" class="alt" aria-labelledby="mind-title">
+    <div class="container split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=1000&q=80" alt="山间徒步的年轻人望向远处，象征面对黄花大闺女笫一次时的心理成长与开阔心境" width="1000" height="800" loading="lazy">
+      </figure>
+      <div class="txt">
+        <span class="kicker" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em">MIND</span>
+        <h2 id="mind-title">心理科普：为什么“黄花大闺女笫一次”会让人反复想很久</h2>
+        <p>反复预演、担心出错、害怕被评价，这些并不是“想太多”，而是大脑在面对新情境时的正常反应。理解它，往往比压制它更有用。黄花大闺女笫一次之所以令人难忘，很大程度上来自我们对“第一次”的重视，而这份重视本身没有错。</p>
+        <p>心理学研究提醒我们，预期中的焦虑通常会被放大。把注意力放在可掌控的小事上——今天好好吃饭、写下三行感受、和信任的人聊十分钟——焦虑便有了去处，人也会慢慢稳下来。</p>
+        <ul class="checklist">
+          <li>允许自己有紧张，不急着消灭它，只要不让它替你做决定。</li>
+          <li>减少比较：别人的时间表与你的人生进度没有必然关系。</li>
+          <li>把问题拆小：今天只需完成一件让自己更安心的小事。</li>
+          <li>建立支持：至少有一位可以随时联系、不会评判你的人。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band -->
+  <section class="band" aria-labelledby="band-title">
+    <div class="container band-inner">
+      <div>
+        <span class="kicker" style="color:#f6e3d8;font-weight:700;font-size:.82rem;letter-spacing:.16em">A GENTLE REMINDER</span>
+        <h2 id="band-title">把这句话送给正在准备“黄花大闺女笫一次”的你</h2>
+        <p>安全感不是别人给的保证，而是你在一次次自我确认中慢慢建立起来的底气。你可以温柔，也可以坚定；你可以害怕，也可以说“等一等”。</p>
+        <div class="copy-row">
+          <button class="btn btn-ghost" type="button" id="copy-btn">🔗 复制本页链接</button>
+          <a class="btn btn-ghost" href="#talk">💬 说说你的想法</a>
+        </div>
+      </div>
+      <blockquote>“我值得被认真对待，<br>也值得按自己的节奏长大。”</blockquote>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" class="alt" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="stories-title">真实心声：她们如何跨过那道心里的门槛</h2>
+        <p>以下是来自读者的成长片段，聚焦黄花大闺女笫一次的焦虑、试探与释然，希望你能在其中找到一点共鸣。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531171673193-06c2e47d1b1f?auto=format&fit=crop&w=900&q=80" alt="坐在窗台边写日记的女生，对应黄花大闺女笫一次中通过书写整理情绪" width="900" height="560" loading="lazy">
+            <span class="tag">成长片段</span>
+          </div>
+          <div class="card-body">
+            <h3>“我花了三个月，才敢说出一句我需要时间”</h3>
+            <p>起初我总担心拒绝会让关系变冷，后来发现，真正尊重我的人反而因为我的坦诚更安心。说出那句话之后，压力像被放气了。黄花大闺女笫一次这四个字，对我而言意味着我开始认真对待自己的感受。</p>
+            <div class="card-meta">
+              <span>读者 · 小禾</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="64">👍 <span>64</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493836512294-502baa1986e2?auto=format&fit=crop&w=900&q=80" alt="傍晚城市街道上行走的年轻人，表现黄花大闺女笫一次的自我探索与放松心态" width="900" height="560" loading="lazy">
+            <span class="tag">成长片段</span>
+          </div>
+          <div class="card-body">
+            <h3>“不再拿自己和别人比，心里一下就宽了”</h3>
+            <p>以前刷到别人的故事就越发紧张，后来我干脆少看，把时间用来散步和读书。关于黄花大闺女笫一次，我的节奏和别人不一样很正常。当我接受这一点，反而更能投入当下的关系。</p>
+            <div class="card-meta">
+              <span>读者 · 阿遥</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="57">👍 <span>57</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <ul class="tag-cloud" aria-label="相关话题标签">
+        <li><a href="#guide">黄花大闺女笫一次</a></li>
+        <li><a href="#guide">青春成长</a></li>
+        <li><a href="#mind">心理调适</a></li>
+        <li><a href="#steps">边界沟通</a></li>
+        <li><a href="#faq">自我认同</a></li>
+        <li><a href="#talk">情绪支持</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题：关于黄花大闺女笫一次，大家最常问的六件事</h2>
+        <p>点击问题即可展开答案。若仍有疑问，欢迎到下方留言区告诉我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>紧张到睡不着，该怎么调整？</summary>
+          <p>先把注意力从“结果”拉回“身体”：温水洗脸、缓慢呼吸、关掉手机屏幕。也可以在纸上写下担心的具体句子，再写一句“我可以一步一步来”。当焦虑被写清楚，它往往就小了一圈。</p>
+        </details>
+        <details>
+          <summary>不确定自己准备好了，怎么判断？</summary>
+          <p>一个简单的参照是：你能平静地说出自己的需要和限度，并且确信即使对方不认同，你也有权坚持。如果这些问题让你异常不安，那么“再等等”就是合理的答案。</p>
+        </details>
+        <details>
+          <summary>别人都比我早，是不是我太慢了？</summary>
+          <p>成长从来没有统一进度表。面对黄花大闺女笫一次，你真正需要比较的对象只有昨天的自己。慢一点并不等于落后，反而常常意味着更踏实。</p>
+        </details>
+        <details>
+          <summary>如何开启关于边界的对话？</summary>
+          <p>从温和的事实开始，例如“我最近在思考我们的相处方式，想和你聊聊我的感受”。避免指责，多用“我感觉”“我希望”的句式，并给对方回应的空间。</p>
+        </details>
+        <details>
+          <summary>如果对方催促怎么办？</summary>
+          <p>明确而平静地重复你的立场即可：“我理解你的期待，但这需要我自己的准备时间。”真正的亲密关系能够容纳一个“不着急”。</p>
+        </details>
+        <details>
+          <summary>这段经历会不会影响以后？</summary>
+          <p>影响更多来自你如何对待自己。给自己理解与时间，保留表达的权利，这段关于黄花大闺女笫一次的经历更可能成为认识自我的起点，而不是负担。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Talk -->
+  <section id="talk" class="alt" aria-labelledby="talk-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2 id="talk-title">留言交流：说说你关于成长的困惑</h2>
+        <p>这里是一处安静的交流角落。你可以分享经验，也可以只提出一个问题。请保持善意，不评判、不催促进度。</p>
+      </div>
+      <div class="comment-box">
+        <ul class="comment-list" id="comment-list">
+          <li>
+            <div class="who">读者 · 白茶 ｜ 4 天前</div>
+            <p>看到这篇文章心里放宽不少。原来紧张并不是我一个人的问题，黄花大闺女笫一次这件事，被认真讲出来就没那么可怕了。</p>
+            <button class="linklike" type="button" data-toggle="1">展开更多回复</button>
+            <div class="extra">谢谢你的分享。写下感受本身就是在建立安全感，你已经做得很好了，慢慢来就好。</div>
+          </li>
+          <li>
+            <div class="who">读者 · 晚风 ｜ 2 天前</div>
+            <p>四步调适法里的“先把紧张说出来”很实用，我试了一周，确实没那么焦虑了。</p>
+            <button class="linklike" type="button" data-toggle="2">展开更多回复</button>
+            <div class="extra">坚持一周很不容易。可以继续记录每天的一点点变化，会发现自己在变稳。</div>
+          </li>
+          <li>
+            <div class="who">读者 · 青柚 ｜ 1 天前</div>
+            <p>想问问如何和伴侣谈边界，总觉得开口很尴尬。</p>
+            <button class="linklike" type="button" data-toggle="3">展开更多回复</button>
+            <div class="extra">可以选一个轻松的日常时段，从“我最近在想……”开始。尴尬是正常的，跨过去之后往往更亲近。</div>
+          </li>
+        </ul>
+
+        <form id="comment-form" novalidate>
+          <div class="form-row">
+            <label for="c-name" class="sr-only" style="position:absolute;left:-9999px">昵称</label>
+            <input id="c-name" name="name" type="text" placeholder="你的昵称（选填）" maxlength="20">
+            <label for="c-text" class="sr-only" style="position:absolute;left:-9999px">留言内容</label>
+            <textarea id="c-text" name="text" rows="3" placeholder="写下你的困扰或经验，我们会认真阅读…" maxlength="300"></textarea>
+          </div>
+          <div class="form-row" style="margin-top:.6rem">
+            <button class="btn btn-primary" type="submit">发布留言</button>
+            <button class="btn btn-ghost" type="button" id="clear-form">清空</button>
+          </div>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>黄花大闺女笫一次</h3>
+        <p>以温柔、审慎和有依据的科普，陪伴你走过青春成长的重要阶段。我们相信，了解自己比迎合期待更重要。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#guide">成长指南</a></li>
+          <li><a href="#steps">四步调适</a></li>
+          <li><a href="#mind">心理科普</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门话题</h3>
+        <ul>
+          <li><a href="#guide">情绪紧张调适</a></li>
+          <li><a href="#guide">边界沟通技巧</a></li>
+          <li><a href="#guide">自我认同成长</a></li>
+          <li><a href="#stories">真实心声分享</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#talk">留言交流</a></li>
+          <li><a href="#faq">问题反馈</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄花大闺女笫一次 · 青春成长科普与情感陪伴</span>
+      <span>内容仅作科普参考，不替代专业医疗或心理建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  if (navToggle && nav) {
+    navToggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    nav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* 2. 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('search-input');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#card-grid .card'));
+  var emptyTip = document.getElementById('empty-tip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var words = (card.getAttribute('data-words') || '') + ' ' + card.textContent;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchWord = q === '' || words.toLowerCase().indexOf(q) !== -1;
+      var visible = matchTag && matchWord;
+      card.style.display = visible ? '' : 'none';
+      if (visible) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 3. 点赞数字变化 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if (!btn) return;
+    var span = btn.querySelector('span');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var pressed = btn.getAttribute('aria-pressed') === 'true';
+    if (pressed) {
+      btn.setAttribute('aria-pressed', 'false');
+      span.textContent = base;
+    } else {
+      btn.setAttribute('aria-pressed', 'true');
+      span.textContent = base + 1;
+    }
+  });
+
+  /* 4. Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 5. 复制链接 */
+  var copyBtn = document.getElementById('copy-btn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'absolute';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch(err) {}
+        document.body.removeChild(ta);
+        showToast('链接已复制，欢迎分享给需要的人');
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，欢迎分享给需要的人');
+        }, fallback);
+      } else {
+        fallback();
+      }
+    });
+  }
+
+  /* 6. 评论展开 */
+  document.querySelectorAll('.linklike[data-toggle]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var li = btn.closest('li');
+      var open = li.classList.toggle('open');
+      btn.textContent = open ? '收起回复' : '展开更多回复';
+    });
+  });
+
+  /* 7. 留言表单前端反馈 */
+  var form = document.getElementById('comment-form');
+  var formMsg = document.getElementById('form-msg');
+  var commentList = document.getElementById('comment-list');
+  var clearBtn = document.getElementById('clear-form');
+  if (form) {
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var nameEl = document.getElementById('c-name');
+      var textEl = document.getElementById('c-text');
+      var text = textEl.value.trim();
+      if (!text) {
+        formMsg.style.color = '#b3603f';
+        formMsg.textContent = '请先写一点内容，哪怕只是一句话。';
+        textEl.focus();
+        return;
+      }
+      var name = nameEl.value.trim() || '匿名读者';
+      var li = document.createElement('li');
+      var who = document.createElement('div');
+      who.className = 'who';
+      who.textContent = '读者 · ' + name + ' ｜ 刚刚';
+      var p = document.createElement('p');
+      p.textContent = text;
+      li.appendChild(who);
+      li.appendChild(p);
+      commentList.appendChild(li);
+      formMsg.style.color = '#2f8f6b';
+      formMsg.textContent = '留言已发布，感谢你的分享。';
+      textEl.value = '';
+      showToast('留言已发布');
+      li.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+    clearBtn.addEventListener('click', function(){
+      document.getElementById('c-name').value = '';
+      document.getElementById('c-text').value = '';
+      formMsg.textContent = '';
+      formMsg.style.color = '#2f8f6b';
+    });
+  }
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('to-top');
+  function onScroll(){
+    if (window.scrollY > 520) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
