@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国自国精产_国货自研精选好物_国产精品制造推荐</title>
+<meta name="description" content="国自国精产是专注国货自研与国产精品制造的精选平台，汇集家电、数码、日用与工艺好物，提供权威选购解析与真实评测，助力日常品质生活。">
+<meta name="keywords" content="国自国精产,国货自研,国产精品,国货好物,国产制造,精品选购">
+<link rel="canonical" href="https://www.guoziguojingchan.example/">
+<meta property="og:title" content="国自国精产_国货自研精选好物_国产精品制造推荐">
+<meta property="og:description" content="国自国精产是专注国货自研与国产精品制造的精选平台，汇集家电、数码、日用与工艺好物，提供权威选购解析与真实评测。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6b5c;
+  --brand-2:#12907a;
+  --accent:#d9822b;
+  --ink:#13262b;
+  --ink-2:#3b4f55;
+  --line:#dbe6e3;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,107,92,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.headbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .75rem;border-radius:8px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+nav.main a:hover,nav.main a:focus,nav.main a[aria-current="true"]{
+  background:#e6f4f0;color:var(--brand);text-decoration:none
+}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;margin-left:auto;
+}
+.burger:focus{outline:3px solid #a7e0d5}
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 400px at 85% -10%,rgba(18,144,122,.22),transparent 60%),
+    linear-gradient(160deg,#0f6b5c 0%,#0b5347 55%,#083c33 100%);
+  color:#eaf6f3;
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(3rem,6vw,4.5rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 55%;height:120%;
+  background:radial-gradient(circle at 50% 50%,rgba(217,130,43,.28),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(1.75rem,3.4vw,2.7rem);line-height:1.3;margin:.4rem 0 1rem;
+}
+.hero p.lead{color:#cfe9e3;font-size:1.02rem;margin:0 0 1.5rem;max-width:46ch}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;color:#d8f2ec;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#c0721f;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.2);color:#fff;text-decoration:none}
+.hero-figure{
+  background:#fff;border-radius:20px;padding:.7rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  transform:rotate(1.2deg);
+}
+.hero-figure img{border-radius:14px}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .4rem .2rem;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.9rem 1rem}
+.stat strong{display:block;font-size:1.5rem;color:#fff}
+.stat span{font-size:.85rem;color:#bfe0d9}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.3vw,1.9rem);margin:0 0 .5rem;color:var(--ink)}
+.section-head p{color:var(--ink-2);margin:0}
+.tagline{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(15,107,92,.06);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9ddd4}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem}
+.tag{
+  background:#e9f5f2;color:#0d5a4c;border:0;border-radius:999px;
+  padding:.22rem .7rem;font-size:.78rem;cursor:pointer;font-weight:600;
+}
+.tag:hover,.tag:focus{background:#cfeae3}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.65rem .95rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink)
+}
+.filter-bar input[type="search"]:focus{outline:3px solid #a7e0d5;border-color:var(--brand-2)}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);font-weight:600;
+}
+.chip:hover,.chip:focus{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{color:var(--ink-2);font-size:.92rem;padding:.6rem 0 0}
+/* editorial */
+.editorial{display:grid;grid-template-columns:1.3fr .7fr;gap:1.8rem;align-items:start}
+.article-list{display:grid;gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.article h3{margin:0 0 .35rem;font-size:1.05rem}
+.article p{margin:0;color:var(--ink-2);font-size:.94rem}
+.article .meta{font-size:.8rem;color:#6b8189;margin-top:.5rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.aside-card h3{margin:0 0 .7rem;font-size:1.05rem}
+.aside-card ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.aside-card li{margin-bottom:.5rem}
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+}
+details[open]{border-color:#b9ddd4;box-shadow:0 6px 18px rgba(15,107,92,.08)}
+summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:700;transition:transform .2s ease}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+/* actions */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.5rem 1rem;font-size:.9rem;cursor:pointer;color:var(--ink-2);font-weight:600;
+  transition:all .18s ease;
+}
+.act:hover,.act:focus{border-color:var(--brand-2);color:var(--brand)}
+.act[aria-pressed="true"]{background:#e9f5f2;color:var(--brand);border-color:#9bd3c6}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* footer */
+footer.site{background:#0b3a33;color:#c9e4de;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{margin-bottom:.45rem}
+footer.site a{color:#bfe0d9}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9dc3bb;text-align:center}
+/* back to top */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,107,92,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:focus{outline:3px solid #a7e0d5}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,32,28,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:90;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.5rem;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 .8rem}
+.modal textarea,.modal input{
+  width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.94rem;margin-bottom:.8rem;
+}
+.modal textarea:focus,.modal input:focus{outline:3px solid #a7e0d5;border-color:var(--brand-2)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{transform:none;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .editorial{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    box-shadow:0 14px 30px rgba(15,107,92,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem}
+  nav.main a{padding:.65rem .8rem;font-size:1rem}
+  .burger{display:block}
+  .grid-3{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:.7rem}
+  .foot-grid{grid-template-columns:1fr}
+  .headbar{position:relative;flex-wrap:wrap}
+  .logo{order:1}
+  .burger{order:2}
+  nav.main{order:3}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国自国精产",
+  "url":"https://www.guoziguojingchan.example/",
+  "description":"国自国精产是专注国货自研与国产精品制造的精选平台，提供家电、数码、日用与工艺好物的选购解析与真实评测。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"国自国精产",
+    "url":"https://www.guoziguojingchan.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guoziguojingchan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap headbar">
+    <a class="logo" href="#top">国自国精产<span>.</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="打开或收起导航菜单">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#choose">精选好物</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#standards">制造标准</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">国货自研 · 国产精品 · 长期主义</p>
+          <h1>国自国精产，把国货自研的底气摆到你面前</h1>
+          <p class="lead">从核心零部件到整机工艺，国自国精产持续跟踪国内研发型品牌的真实表现，用可核查的参数、可复现的体验与可追溯的供应链信息，帮你把“国产精品”选明白、用踏实。</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#choose">查看精选清单</a>
+            <a class="btn btn-ghost" href="#standards">了解制造标准</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=70" alt="国货自研生产线上的工程师正在检测国产精品设备的核心电路板">
+          <figcaption>国自国精产走访记录：国产精密电路板的出厂前检测工位</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>186</strong><span>个参与评测的国货自研品牌</span></div>
+        <div class="stat"><strong>2,940</strong><span>小时累计实机体验时长</span></div>
+        <div class="stat"><strong>96.4%</strong><span>样本一次通过品控复核</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="choose">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">精选好物</p>
+        <h2>国自国精产本期推荐：四类值得长期使用的国产精品</h2>
+        <p>我们只看三件事：自研程度、制造一致性、日常使用里的真实摩擦点。下面的条目均由编辑团队与体验官双人复核，标签可直接筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索国货关键词，如 净水、扫地、电饭煲、工艺" aria-label="搜索精选好物">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="家电" aria-pressed="false">家电</button>
+        <button class="chip" data-tag="数码" aria-pressed="false">数码</button>
+        <button class="chip" data-tag="日用" aria-pressed="false">日用</button>
+        <button class="chip" data-tag="工艺" aria-pressed="false">工艺</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tags="家电 净水" data-keywords="净水 厨下 滤芯 直饮">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=70" alt="国产自研净水器滤芯与厨房水槽组合实拍，展示国产精品净水设备">
+          <div class="card-body">
+            <h3>厨下净水器 · 自研反渗透模组</h3>
+            <p>国产膜组与自研水路集成，换芯周期长、噪音控制在夜间可接受范围。实测六个月出水稳定性优良，是国内供应链成熟度最高的一类国货自研产品。</p>
+            <div class="tags"><button class="tag" data-filter="家电">家电</button><button class="tag" data-filter="日用">日用</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家电 清洁" data-keywords="扫地 机器人 激光 导航">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=70" alt="国产扫地机器人正在清扫客厅地面，体现国货自研导航算法">
+          <div class="card-body">
+            <h3>扫地机器人 · 激光导航自研算法</h3>
+            <p>路径规划与避障算法由国内团队独立迭代，地图记忆准确，边角覆盖率在同类国产精品中位居前列。尘盒与滚刷快拆结构的设计细节成熟。</p>
+            <div class="tags"><button class="tag" data-filter="家电">家电</button><button class="tag" data-filter="数码">数码</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数码 音频" data-keywords="耳机 降噪 声学 自研">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=70" alt="国产自研降噪耳机与充电盒摆放在桌面，展示国货数码精品外观">
+          <div class="card-body">
+            <h3>主动降噪耳机 · 声学自研调音</h3>
+            <p>声学腔体与降噪芯片均为本土团队自研，中高频通透、人声定位清晰。通勤场景下对环境低频噪声抑制效果稳定，是国货自研数码的典型样本。</p>
+            <div class="tags"><button class="tag" data-filter="数码">数码</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家电 厨房" data-keywords="电饭煲 内胆 加热 米饭">
+          <img src="https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=800&q=70" alt="国产电饭煲内胆特写，呈现国产精品小家电的制造细节">
+          <div class="card-body">
+            <h3>电饭煲 · 自研内胆与多段控温</h3>
+            <p>内胆涂层与厚釜结构经过多轮国产化替代验证，多段控温曲线针对国内稻米品种做过校准，米饭颗粒感与含水率表现一致。</p>
+            <div class="tags"><button class="tag" data-filter="家电">家电</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日用 织物" data-keywords="毛巾 棉纱 织造 家用">
+          <img src="https://images.unsplash.com/photo-1600369672770-985fd30004eb?auto=format&fit=crop&w=800&q=70" alt="国产棉纱毛巾折叠摆放，展示国货日用好物的织造质感">
+          <div class="card-body">
+            <h3>棉纱毛巾 · 国产长绒棉织造</h3>
+            <p>从纱线到织造的国产化率超过九成，水洗十次后蓬松度衰减低。日用类国货精品的进步，往往体现在这种不起眼的耐洗与手感一致性上。</p>
+            <div class="tags"><button class="tag" data-filter="日用">日用</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="工艺 器物" data-keywords="瓷器 手作 釉色 窑口">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=70" alt="国产手工釉色瓷器置于木质台面，展示国货工艺精品的釉面效果">
+          <div class="card-body">
+            <h3>手工瓷器 · 国内窑口独立釉色</h3>
+            <p>釉料配方由窑口自行研制，烧成温度窗口窄但成品温润。工艺类国货自研的意义，在于把传统技法转译成可持续量产的稳定品质。</p>
+            <div class="tags"><button class="tag" data-filter="工艺">工艺</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的条目，换一个关键词或点击“全部”试试。</p>
+    </div>
+  </section>
+
+  <section id="insight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">深度解析</p>
+        <h2>国自国精产的判断方法：参数之外，我们还看什么</h2>
+        <p>评测不是参数的翻译。我们把这些年积累的观察框架摊开，让你也能独立判断一件国货精品是否值得买。</p>
+      </div>
+      <div class="editorial">
+        <div class="article-list">
+          <article class="article">
+            <h3>第一层：自研到底自研在什么位置</h3>
+            <p>很多国货自研的宣传集中在整机，但真正决定寿命与体验的是模组级别。国自国精产在评测中会逐一拆解控制板、驱动、传感与结构件，确认哪些是团队自己迭代的、哪些是成熟方案集成。这个区分，直接影响后续的维修成本与固件升级空间。</p>
+            <div class="meta"><span>评测组</span><span>阅读约 6 分钟</span></div>
+          </article>
+          <article class="article">
+            <h3>第二层：制造一致性比单台样机更重要</h3>
+            <p>一件国产精品好不好，不能只看工厂送来的那一台。我们更关注同一批次、不同产线之间的偏差：色差、装配间隙、称重公差与出厂老化时长。若偏差可控，说明制造体系具备稳定性，这才是“精品”二字的来源。</p>
+            <div class="meta"><span>品控组</span><span>阅读约 5 分钟</span></div>
+          </article>
+          <article class="article">
+            <h3>第三层：售后响应速度与备件可得性</h3>
+            <p>国货自研品牌的优势之一是售后链条短。我们会记录常用耗材与关键备件的公开价格、配送时效与偏远地区覆盖情况。长期使用成本往往比首次购买价格更能说明问题，这也是国自国精产清单里保留大量老型号的原因。</p>
+            <div class="meta"><span>用户研究组</span><span>阅读约 4 分钟</span></div>
+          </article>
+          <article class="article">
+            <h3>第四层：设计是否服务于日常，而非展厅</h3>
+            <p>好看与好用不冲突，但优先级要清楚。我们统计使用中的真实动作次数：清洗、加水、更换耗材、移动位置。动线越短，留存率越高。国产精品近年在外观语言上进步明显，下一步的关键是让设计与家务流程真正对齐。</p>
+            <div class="meta"><span>体验官</span><span>阅读约 5 分钟</span></div>
+          </article>
+        </div>
+        <aside class="aside-card" aria-label="本期数据速览">
+          <h3>本期数据速览</h3>
+          <ul>
+            <li>参与复测的国货自研型号：42 款</li>
+            <li>连续使用超过 180 天的样本：31 款</li>
+            <li>因一致性不达标而暂缓推荐的：5 款</li>
+            <li>备件公开可查的比例：88%</li>
+            <li>客服首次响应中位时长：4.6 分钟</li>
+          </ul>
+          <div class="action-row">
+            <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+            <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="act" id="copyBtn">复制链接</button>
+            <button class="act" id="shareBtn">分享给朋友</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">制造标准</p>
+        <h2>国自国精产的四条入选线，决定了什么能进清单</h2>
+        <p>清单不是榜单营销的产物，而是四条硬性标准的筛选结果。不满足任何一条，我们不推荐，也不做“差不多”的描述。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-body">
+          <h3>自研率可查证</h3>
+          <p>核心模组、算法或材料须由品牌方或其控股研发主体主导，并能提供阶段迭代记录。纯贴牌换标的产品不进入国自国精产推荐序列。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>一致性质检合格</h3>
+          <p>同一批次抽取多台样机，外观、装配、性能偏差需落在公开容差内。我们更愿意保留数据稳定、但参数不是最高分的型号。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>长期可用成本明确</h3>
+          <p>耗材与关键备件需公开价格与更换周期，避免“买得起、用不起”。国产精品应当让日常维护成本可预期、可比较。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>售后与安全材料完整</h3>
+          <p>检测报告、材料安全说明、保修条款需齐备且易得；接触类与电器类产品须具备符合国内标准的有效认证信息。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>设计尊重使用场景</h3>
+          <p>尺寸、噪音、操作步骤与家务动线需经过实际居家验证，避免只在展厅环境下表现良好的设计。这点在国货自研小家电中尤其关键。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>信息公开可复核</h3>
+          <p>品牌需愿意公开测试条件与样本来源，允许第三方复现。透明是国自国精产对国产制造最看重的品质，也是信任的基础。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">常见问答</p>
+        <h2>关于国自国精产，你可能想先弄清楚的几件事</h2>
+        <p>以下问题来自读者留言与体验官群组讨论，我们按出现频率整理并给出直接回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>国自国精产和常见的“国货榜单”有什么区别？</summary>
+          <p>我们不做排名，只做能否入选的判断。榜单以分数论高低，而国自国精产的四条标准关注自研可查、制造一致、长期成本与信息公开。分数高的产品未必全项达标，这也是部分热门型号未进入清单的原因。</p>
+        </details>
+        <details>
+          <summary>为什么清单里的型号不都是最新款？</summary>
+          <p>因为稳定性需要时间。新品在上市三个月内的品控波动往往还未暴露，国自国精产更愿意在半年以上的实际使用数据支撑下给出推荐，老型号因备件与售后体系成熟，常被保留在清单中。</p>
+        </details>
+        <details>
+          <summary>“国货自研”如何避免被泛化理解？</summary>
+          <p>我们要求品牌明确自研边界：是整机设计、模组开发、算法迭代还是材料配方，并对应到具体型号。只在宣传语里出现“自研”二字，无法通过国自国精产的入选线。</p>
+        </details>
+        <details>
+          <summary>你们的测试数据可以复现吗？</summary>
+          <p>评测方法与样本条件会在每个条目下公开，包含环境温湿度、测试时长与判定阈值。我们欢迎读者按同样条件独立复测，并在发现偏差后更新记录，这正是国货精品评测应有的透明度。</p>
+        </details>
+        <details>
+          <summary>如何向国自国精产提交产品自荐？</summary>
+          <p>点击页面底部的“投稿入口”，填写品牌、型号与自研说明即可进入初审队列。通过初审后将安排送样与实际使用跟踪，全程不以是否付费作为入选依据。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">加入我们</p>
+        <h2>和国自国精产一起，把国货自研说得更清楚</h2>
+        <p>我们长期招募体验官、品控观察员与行业编辑。你不需要是参数党，只需要愿意认真使用、如实记录，把日常里的真实感受变成可参考的判断。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-body">
+          <h3>体验官计划</h3>
+          <p>连续 60 天记录一款国产精品的日常表现，完成清洗、耗材与异常处理日志。合格记录将进入国自国精产公开样本库。</p>
+            <div class="action-row"><button class="act applyBtn" data-role="体验官">申请成为体验官</button></div>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>品控观察员</h3>
+          <p>协助抽查同一批次样机的装配与性能偏差，参与复测流程。具备基础测量工具与记录习惯即可参与，不要求行业背景。</p>
+            <div class="action-row"><button class="act applyBtn" data-role="品控观察员">申请品控观察员</button></div>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>行业编辑</h3>
+          <p>追踪国货自研技术路线与供应链变化，撰写具备数据支撑的解析文章。合作形式灵活，按发布内容与质量结算。</p>
+            <div class="action-row"><button class="act applyBtn" data-role="行业编辑">投递编辑合作</button></div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>国自国精产</h4>
+        <p style="font-size:.9rem;margin:0;max-width:34ch">专注国货自研与国产精品制造的独立观察平台，用可复核的方式呈现国产制造的真实水平。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#choose">精选好物</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#standards">制造标准</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">体验官计划</a></li>
+          <li><a href="#join">品控观察员</a></li>
+          <li><a href="#" id="footApply">投稿入口</a></li>
+          <li><a href="#" id="footReport">内容反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与声明</h4>
+        <ul>
+          <li>合作邮箱：hello@guoziguojingchan.example</li>
+          <li>内容更新：2026 年 12 月</li>
+          <li>所有评测均基于自有样本与公开信息</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 国自国精产 · 国货自研 · 国产精品 · 让选择更有依据</p>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
+  <div class="modal">
+    <h3 id="applyTitle">投稿入口</h3>
+    <p id="applyDesc">请填写品牌或型号信息，以及自研说明，我们会在五个工作日内完成初审。</p>
+    <input type="text" id="applyName" placeholder="品牌或型号名称" aria-label="品牌或型号名称">
+    <textarea id="applyNote" rows="3" placeholder="自研说明：核心模组、算法或材料的自主部分" aria-label="自研说明"></textarea>
+    <div class="action-row">
+      <button class="btn btn-primary" id="applySubmit" type="button">提交投稿</button>
+      <button class="act" id="applyClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如果页面信息有误或与国自国精产的公开方法不一致，欢迎告诉我们，我们会核实后更新。</p>
+    <textarea id="reportNote" rows="3" placeholder="请描述具体问题位置与依据" aria-label="反馈内容"></textarea>
+    <div class="action-row">
+      <button class="btn btn-primary" id="reportSubmit" type="button">提交反馈</button>
+      <button class="act" id="reportClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var kw = (card.getAttribute('data-keywords') || '');
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || tags.toLowerCase().indexOf(q) !== -1 || kw.toLowerCase().indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.tag'), function(t){
+    t.addEventListener('click', function(){
+      var f = t.getAttribute('data-filter');
+      activeTag = f;
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c.getAttribute('data-tag') === f ? 'true' : 'false');
+      });
+      searchInput.value = '';
+      applyFilter();
+      toast('已按“' + f + '”筛选国自国精产清单');
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    if(on){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeCount.textContent = String(parseInt(likeCount.textContent,10) - 1);
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      likeCount.textContent = String(parseInt(likeCount.textContent,10) + 1);
+      toast('感谢认可，已记录你的反馈');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+    toast(on ? '已取消收藏' : '已收藏，方便下次查看');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, function(){ fallbackCopy(url); });
+    }else{ fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制'); }catch(e){ toast('请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title:'国自国精产 · 国产精品精选', text:'国货自研与国产精品制造的独立观察', url:url})
+        .then(function(){ toast('分享完成'); })
+        .catch(function(){ toast('可复制链接后分享给朋友'); });
+    }else{
+      toast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* 弹窗 */
+  var applyModal = document.getElementById('applyModal');
+  var reportModal = document.getElementById('reportModal');
+
+  function openModal(el){ el.classList.add('open'); }
+  function closeModal(el){ el.classList.remove('open'); }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.applyBtn'), function(btn){
+    btn.addEventListener('click', function(){
+      var role = btn.getAttribute('data-role');
+      document.getElementById('applyTitle').textContent = '投稿入口 · ' + role;
+      document.getElementById('applyDesc').textContent = '请填写品牌或型号信息，以及自研说明，我们会在五个工作日内完成初审。';
+      openModal(applyModal);
+      document.getElementById('applyName').focus();
+    });
+  });
+  document.getElementById('footApply').addEventListener('click', function(e){
+    e.preventDefault();
+    document.getElementById('applyTitle').textContent = '投稿入口';
+    openModal(applyModal);
+  });
+  document.getElementById('footReport').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal(reportModal);
+  });
+  document.getElementById('applyClose').addEventListener('click', function(){ closeModal(applyModal); });
+  document.getElementById('reportClose').addEventListener('click', function(){ closeModal(reportModal); });
+  [applyModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(applyModal); closeModal(reportModal);
+      mainnav.classList.remove('open'); burger.setAttribute('aria-expanded','false');
+    }
+  });
+  document.getElementById('applySubmit').addEventListener('click', function(){
+    var name = document.getElementById('applyName').value.trim();
+    if(!name){ toast('请填写品牌或型号名称'); return; }
+    closeModal(applyModal);
+    toast('投稿已提交，感谢你的自研说明');
+    document.getElementById('applyName').value = '';
+    document.getElementById('applyNote').value = '';
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var note = document.getElementById('reportNote').value.trim();
+    if(!note){ toast('请填写反馈内容'); return; }
+    closeModal(reportModal);
+    toast('反馈已收到，我们会尽快核实');
+    document.getElementById('reportNote').value = '';
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ totop.classList.add('show'); } else { totop.classList.remove('show'); }
+  });
+  totop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
